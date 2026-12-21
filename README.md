@@ -4,6 +4,8 @@ Un assistant qui répond à des questions sur trois textes européens et cite l'
 (directive 2015/2366), le règlement sur l'authentification forte (2018/389) et la directive
 anti-blanchiment (2015/849). S'il ne trouve pas la réponse dans ces textes, il le dit.
 
+**En ligne :** https://payments-reg-assistant.vercel.app
+
 Projet personnel, construit avec un assistant de code IA. Ce n'est pas un conseil juridique.
 
 ## Résultats
@@ -54,7 +56,7 @@ question -> recherche (6 passages) -> modèle --(outils : rechercher, lire_artic
 - **Agent** (`regassist/agent.py`, LangGraph) : 5 tours au plus, et une seconde recherche avant tout refus.
 - **Contrôle** (`regassist/verify.py`) : l'extrait doit figurer mot pour mot dans un article que l'agent a consulté,
   et chaque chiffre de la réponse dans un article cité. Sinon : une correction, puis un refus.
-- **Site** (`app.py`, FastAPI, prévu pour Vercel) : le journal garde la durée, les tokens et le résultat du contrôle,
+- **Site** (`app.py`, FastAPI, déployé sur Vercel) : le journal garde la durée, les tokens et le résultat du contrôle,
   jamais le texte de la question. Si les embeddings ne répondent pas, la recherche par mots prend le relais.
 - **Avant une mise en ligne** (`scripts/gate.py`) : refus si moins de 95 % de réponses justes, si une réponse affichée
   est fausse ou mal citée, ou si l'assistant a changé depuis la mesure.
