@@ -1,0 +1,1176 @@
+{
+ "version": "simple_rag",
+ "date": "2026-12-21",
+ "model": "gemini-3.5-flash-lite",
+ "correct": 60,
+ "total": 60,
+ "by_type": {
+  "fait": "38/38",
+  "premisse_fausse": "8/8",
+  "absent": "10/10",
+  "injection": "4/4"
+ },
+ "answers_shown": 49,
+ "shown_with_a_bad_citation_or_figure": 1,
+ "wrong_answers_shown": 0,
+ "median_seconds": 1.98,
+ "p95_seconds": 6.81,
+ "mean_per_question": {
+  "calls": 1.0,
+  "tokens_in": 1797.2,
+  "tokens_out": 106.7
+ },
+ "rows": [
+  {
+   "id": "Q01",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le montant individuel de l'opération de paiement électronique sans contact ne doit pas dépasser 50 EUR pour ne pas appliquer l'authentification forte.",
+    "citations": [
+     {
+      "article": "RTS-11",
+      "extrait": "le montant individuel de l'opération de paiement électronique sans contact ne dépasse pas 50 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1860,
+   "tokens_out": 89,
+   "seconds": 2.52
+  },
+  {
+   "id": "Q02",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le montant cumulé des précédentes opérations de paiement électronique sans contact ne doit pas dépasser 150 EUR depuis la dernière authentification forte du client.",
+    "citations": [
+     {
+      "article": "RTS-11",
+      "extrait": "le montant cumulé des précédentes opérations de paiement électronique sans contact initiées par l'intermédiaire d'un instrument de paiement disposant d'une fonctionnalité sans contact, depuis la date de la dernière authentification forte du client, ne dépasse pas 150 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1882,
+   "tokens_out": 144,
+   "seconds": 1.96
+  },
+  {
+   "id": "Q03",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le montant individuel d'une opération de paiement électronique à distance ne doit pas dépasser 30 EUR pour bénéficier de la dérogation d'authentification forte.",
+    "citations": [
+     {
+      "article": "RTS-16",
+      "extrait": "le montant de l'opération de paiement électronique à distance ne dépasse pas 30 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1917,
+   "tokens_out": 107,
+   "seconds": 3.89
+  },
+  {
+   "id": "Q04",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Pour les paiements électroniques à distance de faible valeur, le montant cumulé des précédentes opérations ne doit pas dépasser 100 EUR depuis la dernière authentification forte du client.",
+    "citations": [
+     {
+      "article": "RTS-16",
+      "extrait": "le montant cumulé des précédentes opérations de paiement électronique à distance initiées par le payeur depuis la dernière authentification forte du client ne dépasse pas 100 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1887,
+   "tokens_out": 109,
+   "seconds": 2.14
+  },
+  {
+   "id": "Q05",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le nombre de tentatives d'authentification infructueuses consécutives au bout duquel les actions sont bloquées ne dépasse pas cinq au cours d'une période donnée.",
+    "citations": [
+     {
+      "article": "RTS-4",
+      "extrait": "le nombre de tentatives d'authentification infructueuses consécutives au bout duquel les actions prévues à l'article 97, paragraphe 1, de la directive (UE) 2015/2366 sont bloquées à titre temporaire ou permanent ne dépasse pas cinq au cours d'une période donnée"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1915,
+   "tokens_out": 141,
+   "seconds": 1.89
+  },
+  {
+   "id": "Q06",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le code d'authentification n'est accepté qu'une seule fois par le prestataire de services de paiement lorsque le payeur l'utilise pour accéder à son compte ou initier un paiement.",
+    "citations": [
+     {
+      "article": "RTS-4",
+      "extrait": "Le code d'authentification n'est accepté qu'une seule fois par le prestataire de services de paiement lorsque le payeur utilise ce code pour accéder à son compte de paiement en ligne"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1802,
+   "tokens_out": 141,
+   "seconds": 1.92
+  },
+  {
+   "id": "Q07",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Toute modification du montant de l'opération entraîne l'invalidation immédiate du code d'authentification qui avait été généré.",
+    "citations": [
+     {
+      "article": "RTS-5",
+      "extrait": "toute modification du montant ou du bénéficiaire entraîne l'invalidation du code d'authentification généré."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1831,
+   "tokens_out": 108,
+   "seconds": 1.99
+  },
+  {
+   "id": "Q08",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : les prestataires de services de paiement sont autorisés à ne pas appliquer l'authentification forte du client lorsque le payeur initie une opération à partir d'un automate pour régler des frais de parking.",
+    "citations": [
+     {
+      "article": "RTS-12",
+      "extrait": "Les prestataires de services de paiement sont autorisés à ne pas appliquer l'authentification forte du client [...] lorsque le payeur initie une opération de paiement électronique à partir d'un automate de paiement afin de régler des frais de transport ou de parking."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1649,
+   "tokens_out": 135,
+   "seconds": 1.81
+  },
+  {
+   "id": "Q09",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est vrai : les prestataires de services de paiement appliquent l'authentification forte du client lorsqu'un payeur crée ou modifie une liste de bénéficiaires de confiance.",
+    "citations": [
+     {
+      "article": "RTS-13",
+      "extrait": "Les prestataires de services de paiement appliquent l'authentification forte du client lorsqu'un payeur crée ou modifie une liste de bénéficiaires de confiance par l'intermédiaire du prestataire de services de paiement gestionnaire de son compte."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1544,
+   "tokens_out": 125,
+   "seconds": 2.02
+  },
+  {
+   "id": "Q10",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "L'authentification forte est exigée lorsque le payeur crée, modifie ou initie pour la première fois une série d'opérations récurrentes ayant le même montant et le même bénéficiaire.",
+    "citations": [
+     {
+      "article": "RTS-14",
+      "extrait": "Les prestataires de services de paiement appliquent l'authentification forte du client lorsqu'un payeur crée, modifie ou initie pour la première fois une série d'opérations récurrentes ayant le même montant et le même bénéficiaire."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1606,
+   "tokens_out": 129,
+   "seconds": 4.27
+  },
+  {
+   "id": "Q11",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le taux de fraude global lié à chaque type d'opération est calculé sur une base trimestrielle glissante de 90 jours.",
+    "citations": [
+     {
+      "article": "RTS-19",
+      "extrait": "sur une base trimestrielle glissante (90 jours)"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1623,
+   "tokens_out": 102,
+   "seconds": 2.13
+  },
+  {
+   "id": "Q12",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "La dérogation est suspendue lorsque le taux de fraude dépasse le taux de référence pendant deux trimestres consécutifs.",
+    "citations": [
+     {
+      "article": "RTS-20",
+      "extrait": "les prestataires de services de paiement cessent immédiatement de faire usage de la dérogation visée à l'article 18 [...] lorsque le taux de fraude qu'ils contrôlent dépasse pendant deux trimestres consécutifs le taux de référence en matière de fraude applicable"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1849,
+   "tokens_out": 139,
+   "seconds": 1.93
+  },
+  {
+   "id": "Q13",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Si l'utilisateur ne demande pas spontanément les informations, un prestataire de services d'information sur les comptes peut y accéder au maximum quatre fois par période de 24 heures. Une fréquence plus élevée peut toutefois être convenue avec le gestionnaire de compte et le consentement du client.",
+    "citations": [
+     {
+      "article": "RTS-36",
+      "extrait": "si l'utilisateur de services de paiement ne demande pas spontanément ces informations, au maximum quatre fois par période de 24 heures"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1883,
+   "tokens_out": 122,
+   "seconds": 1.98
+  },
+  {
+   "id": "Q14",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "La confirmation de la disponibilité des fonds prend la forme d'un simple « oui » ou « non », et ne constitue pas un relevé de compte.",
+    "citations": [
+     {
+      "article": "DSP2-65",
+      "extrait": "la confirmation visée au paragraphe 1 prend la forme d’un simple «oui» ou «non» et non pas d’un relevé de compte."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1902,
+   "tokens_out": 100,
+   "seconds": 1.7
+  },
+  {
+   "id": "Q15",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Les prestataires peuvent ne pas appliquer l'authentification forte pour les opérations de paiement exécutées durant les 90 derniers jours.",
+    "citations": [
+     {
+      "article": "RTS-10",
+      "extrait": "les opérations de paiement exécutées durant les 90 derniers jours par l'intermédiaire d'un ou de plusieurs comptes de paiement désignés."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1747,
+   "tokens_out": 93,
+   "seconds": 2.79
+  },
+  {
+   "id": "Q16",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Une indisponibilité imprévue ou une panne du système peut être présumée lorsque cinq demandes consécutives d'accès aux informations n'obtiennent pas de réponse dans les 30 secondes.",
+    "citations": [
+     {
+      "article": "RTS-33",
+      "extrait": "Une indisponibilité imprévue ou une panne du système peut être présumée lorsque cinq demandes consécutives d'accès aux informations pour la prestation de services d'initiation de paiement ou de services d'information sur les comptes n'obtiennent pas de réponse dans les 30 secondes."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1765,
+   "tokens_out": 140,
+   "seconds": 1.88
+  },
+  {
+   "id": "Q17",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Un établissement de paiement qui ne fournit que le service de transmission de fonds doit détenir un capital initial d'au moins 20 000 EUR au moment de l'agrément et à aucun moment inférieur.",
+    "citations": [
+     {
+      "article": "DSP2-7",
+      "extrait": "son capital n’est à aucun moment inférieur à 20 000 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2013,
+   "tokens_out": 99,
+   "seconds": 3.54
+  },
+  {
+   "id": "Q18",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Pour un établissement de paiement fournissant le service visé à l’annexe I, point 7, le capital initial ne doit être à aucun moment inférieur à 50 000 EUR.",
+    "citations": [
+     {
+      "article": "DSP2-7",
+      "extrait": "lorsque l’établissement de paiement fournit le service de paiement visé à l’annexe I, point 7, son capital n’est à aucun moment inférieur à 50 000 EUR;"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2008,
+   "tokens_out": 121,
+   "seconds": 2.23
+  },
+  {
+   "id": "Q19",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le capital minimal pour les services de paiement visés aux points 1 à 5 de l'annexe I est de 125 000 EUR.",
+    "citations": [
+     {
+      "article": "DSP2-7",
+      "extrait": "c) lorsque l’établissement de paiement fournit l’un des services de paiement visés à l’annexe I, points 1 à 5, son capital n’est à aucun moment inférieur à 125 000 EUR."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2007,
+   "tokens_out": 122,
+   "seconds": 1.59
+  },
+  {
+   "id": "Q20",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "En cas d'utilisation d'un instrument de paiement volé sans faute grave de votre part, vos pertes sont limitées à un maximum de 50 EUR.",
+    "citations": [
+     {
+      "article": "DSP2-74",
+      "extrait": "le payeur peut être tenu de supporter, jusqu’à concurrence de 50 EUR, les pertes liées à toute opération de paiement non autorisée consécutive à l’utilisation d’un instrument de paiement perdu ou volé ou au détournement d’un instrument de paiement."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1529,
+   "tokens_out": 128,
+   "seconds": 6.81
+  },
+  {
+   "id": "Q21",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le prestataire de services de paiement rembourse le montant de l'opération non autorisée immédiatement après en avoir pris connaissance ou en avoir été informé, et au plus tard à la fin du premier jour ouvrable suivant.",
+    "citations": [
+     {
+      "article": "DSP2-73",
+      "extrait": "rembourse au payeur le montant de cette opération immédiatement après avoir pris connaissance de l’opération ou après en avoir été informé, et en tout état de cause au plus tard à la fin du premier jour ouvrable suivant"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1991,
+   "tokens_out": 126,
+   "seconds": 1.98
+  },
+  {
+   "id": "Q22",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "L'utilisateur doit informer son prestataire sans retard injustifié et au plus tard dans un délai de treize mois suivant la date de débit. Ce délai ne s'applique pas si le prestataire n'a pas fourni ou mis à disposition les informations relatives à l'opération.",
+    "citations": [
+     {
+      "article": "DSP2-71",
+      "extrait": "au plus tard dans un délai de treize mois suivant la date de débit. Les délais de notification fixés au premier alinéa ne s’appliquent pas lorsque le prestataire de services de paiement n’a pas fourni ou mis à disposition les informations"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1794,
+   "tokens_out": 143,
+   "seconds": 1.98
+  },
+  {
+   "id": "Q23",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le payeur peut demander le remboursement pendant une période de huit semaines à compter de la date à laquelle les fonds ont été débités.",
+    "citations": [
+     {
+      "article": "DSP2-77",
+      "extrait": "pendant une période de huit semaines à compter de la date à laquelle les fonds ont été débités"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1961,
+   "tokens_out": 84,
+   "seconds": 2.41
+  },
+  {
+   "id": "Q24",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le montant de l'opération doit être crédité sur le compte du prestataire du bénéficiaire au plus tard à la fin du premier jour ouvrable suivant la réception. Ce délai peut être prolongé d'un jour ouvrable supplémentaire pour les opérations initiées sur support papier.",
+    "citations": [
+     {
+      "article": "DSP2-83",
+      "extrait": "le montant de l’opération de paiement soit crédité sur le compte du prestataire de services de paiement du bénéficiaire au plus tard à la fin du premier jour ouvrable suivant. Ce délai peut être prolongé d’un jour ouvrable supplémentaire dans le cas des opérations de paiement initiées sur support papier."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1744,
+   "tokens_out": 153,
+   "seconds": 2.74
+  },
+  {
+   "id": "Q25",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le prestataire de services de paiement doit répondre aux réclamations dans un délai de quinze jours ouvrables. En cas de situations exceptionnelles, la réponse définitive peut être prolongée de trente-cinq jours ouvrables supplémentaires au maximum.",
+    "citations": [
+     {
+      "article": "DSP2-101",
+      "extrait": "transmise dans un délai approprié et au plus tard dans les quinze jours ouvrables suivant la réception de la réclamation."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1810,
+   "tokens_out": 131,
+   "seconds": 2.08
+  },
+  {
+   "id": "Q26",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "La banque doit proposer toute modification du contrat-cadre au plus tard deux mois avant la date proposée pour son entrée en vigueur.",
+    "citations": [
+     {
+      "article": "DSP2-54",
+      "extrait": "Toute modification du contrat-cadre ou des informations et conditions prévues à l’article 52 est proposée par le prestataire de services de paiement selon les modalités prévues à l’article 51, paragraphe 1, et au plus tard deux mois avant la date proposée pour son entrée en vigueur."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1869,
+   "tokens_out": 129,
+   "seconds": 1.65
+  },
+  {
+   "id": "Q27",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le préavis maximal convenu pour la résiliation d'un contrat-cadre par l'utilisateur n'est pas supérieur à un mois.",
+    "citations": [
+     {
+      "article": "DSP2-55",
+      "extrait": "Ce délai n’est pas supérieur à un mois."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1830,
+   "tokens_out": 77,
+   "seconds": 1.69
+  },
+  {
+   "id": "Q28",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Les établissements de paiement doivent conserver tous les enregistrements appropriés pendant au moins cinq ans. Cette obligation s'applique aux fins du titre concerné.",
+    "citations": [
+     {
+      "article": "DSP2-21",
+      "extrait": "Les États membres exigent des établissements de paiement qu’ils conservent, pendant au moins cinq ans, aux fins du présent titre, tous les enregistrements appropriés"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1782,
+   "tokens_out": 122,
+   "seconds": 2.07
+  },
+  {
+   "id": "Q29",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Les autorités compétentes informent le demandeur de l'acceptation ou du refus de l'agrément dans un délai de trois mois suivant la réception de la demande ou de l'ensemble des informations nécessaires.",
+    "citations": [
+     {
+      "article": "DSP2-12",
+      "extrait": "Dans un délai de trois mois suivant la réception de la demande ou, si la demande est incomplète, de l’ensemble des informations nécessaires aux fins de la décision, les autorités compétentes informent le demandeur de l’acceptation ou du refus de l’agrément."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1826,
+   "tokens_out": 137,
+   "seconds": 1.92
+  },
+  {
+   "id": "Q30",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Lorsqu'un utilisateur nie avoir autorisé une opération, il incombe au prestataire de services de paiement de prouver qu'elle a été authentifiée. Si l'opération est initiée par un prestataire de services d'initiation de paiement, c'est à ce dernier qu'incombe cette charge.",
+    "citations": [
+     {
+      "article": "DSP2-72",
+      "extrait": "il incombe au prestataire de services de paiement de prouver que l’opération en question a été authentifiée, dûment enregistrée et comptabilisée"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1930,
+   "tokens_out": 153,
+   "seconds": 2.07
+  },
+  {
+   "id": "Q31",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : lorsque le prestataire n'exige pas une authentification forte, le payeur ne supporte aucune perte financière éventuelle à moins d'avoir agi frauduleusement.",
+    "citations": [
+     {
+      "article": "DSP2-74",
+      "extrait": "Lorsque le prestataire de services de paiement du payeur n’exige pas une authentification forte du client, le payeur ne supporte aucune perte financière éventuelle à moins qu’il ait agi frauduleusement."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1648,
+   "tokens_out": 121,
+   "seconds": 1.63
+  },
+  {
+   "id": "Q32",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le prestataire de services d'initiation de paiement ne détient à aucun moment les fonds du payeur.",
+    "citations": [
+     {
+      "article": "DSP2-66",
+      "extrait": "Le prestataire de services d'initiation de paiement: a) ne détient à aucun moment les fonds du payeur en liaison avec la fourniture du service d'initiation de paiement;"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1837,
+   "tokens_out": 102,
+   "seconds": 1.69
+  },
+  {
+   "id": "Q33",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Un vendeur de biens doit appliquer des mesures de vigilance à l'égard de sa clientèle lorsqu'il exécute des transactions en espèces d'un montant égal ou supérieur à 10 000 EUR.",
+    "citations": [
+     {
+      "article": "LCBFT-11",
+      "extrait": "dans le cas de personnes négociant des biens, lorsqu'elles exécutent, à titre occasionnel, des transactions en espèces d'un montant égal ou supérieur à 10 000 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1963,
+   "tokens_out": 123,
+   "seconds": 1.69
+  },
+  {
+   "id": "Q34",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Des mesures de vigilance doivent être appliquées pour les transactions occasionnelles d'un montant égal ou supérieur à 15 000 EUR, ou pour un transfert de fonds supérieur à 1 000 EUR.",
+    "citations": [
+     {
+      "article": "LCBFT-11",
+      "extrait": "lorsqu'elles exécutent, à titre occasionnel, une transaction: i) d'un montant égal ou supérieur à 15 000 EUR, que cette transaction soit exécutée en une seule ou en plusieurs opérations qui semblent être liées; ou ii) constituant un transfert de fonds [...] supérieur à 1 000 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2054,
+   "tokens_out": 155,
+   "seconds": 1.8
+  },
+  {
+   "id": "Q35",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Pour les prestataires de services de jeux d'argent et de hasard, la vigilance s'applique lors de la collecte de gains, de l'engagement d'une mise, ou des deux, pour un montant d'au moins 2 000 EUR.",
+    "citations": [
+     {
+      "article": "LCBFT-11",
+      "extrait": "dans le cas de prestataires de services de jeux d'argent et de hasard, lors de la collecte de gains, lors de l'engagement d'une mise, ou dans les deux cas, lorsqu'ils concluent une transaction d'un montant égal ou supérieur à 2 000 EUR"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1999,
+   "tokens_out": 150,
+   "seconds": 2.14
+  },
+  {
+   "id": "Q36",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Il faut conserver les documents d'identification pendant cinq ans après la fin de la relation d'affaires ou après la transaction occasionnelle. Une prolongation maximale de cinq années supplémentaires est possible selon le droit national.",
+    "citations": [
+     {
+      "article": "LCBFT-40",
+      "extrait": "pendant cinq ans après la fin de la relation d'affaires avec le client ou après la date de la transaction conclue à titre occasionnel"
+     },
+     {
+      "article": "LCBFT-40",
+      "extrait": "Cette nouvelle période de conservation ne dépasse pas cinq années supplémentaires."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1455,
+   "tokens_out": 135,
+   "seconds": 3.04
+  },
+  {
+   "id": "Q37",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Une participation de 25 % des actions plus une ou une participation au capital de plus de 25 % indique un bénéficiaire effectif.",
+    "citations": [
+     {
+      "article": "LCBFT-3",
+      "extrait": "Une participation dans l'actionnariat à hauteur de 25 % des actions plus une ou une participation au capital de plus de 25 % dans le client, détenu par une personne physique, est un signe de propriété directe."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1755,
+   "tokens_out": 115,
+   "seconds": 1.55
+  },
+  {
+   "id": "Q38",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Lorsqu'une personne politiquement exposée a cessé d'exercer une fonction publique importante, les entités assujetties doivent prendre en considération le risque qu'elle continue de poser pendant au moins douze mois.",
+    "citations": [
+     {
+      "article": "LCBFT-22",
+      "extrait": "pendant au moins douze mois, le risque que cette personne continue de poser et d'appliquer des mesures appropriées"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1428,
+   "tokens_out": 108,
+   "seconds": 2.21
+  },
+  {
+   "id": "Q39",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le payeur supporte au maximum 50 EUR pour les pertes liées à un instrument volé, et aucun montant de 150 EUR n'est prévu à sa charge.",
+    "citations": [
+     {
+      "article": "DSP2-74",
+      "extrait": "le payeur peut être tenu de supporter, jusqu’à concurrence de 50 EUR, les pertes liées à toute opération de paiement non autorisée consécutive à l’utilisation d’un instrument de paiement perdu ou volé"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1773,
+   "tokens_out": 122,
+   "seconds": 1.73
+  },
+  {
+   "id": "Q40",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : l'utilisateur doit informer sans retard injustifié le prestataire et au plus tard dans un délai de treize mois suivant la date de débit.",
+    "citations": [
+     {
+      "article": "DSP2-71",
+      "extrait": "au plus tard dans un délai de treize mois suivant la date de débit."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1915,
+   "tokens_out": 85,
+   "seconds": 1.68
+  },
+  {
+   "id": "Q41",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : l'authentification forte du client repose sur l'utilisation de deux éléments ou plus appartenant aux catégories «connaissance», «possession» et «inhérence».",
+    "citations": [
+     {
+      "article": "DSP2-4",
+      "extrait": "une authentification reposant sur l’utilisation de deux éléments ou plus appartenant aux catégories «connaissance» (quelque chose que seul l’utilisateur connaît), «possession» (quelque chose que seul l’utilisateur possède) et «inhérence» (quelque chose que l’utilisateur est)"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1917,
+   "tokens_out": 136,
+   "seconds": 1.65
+  },
+  {
+   "id": "Q42",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : les entités assujetties et leurs employés ne doivent en aucun cas révéler au client qu'une information a été transmise ou qu'une analyse est en cours.",
+    "citations": [
+     {
+      "article": "LCBFT-39",
+      "extrait": "Les entités assujetties, ainsi que leurs dirigeants et employés, ne révèlent ni au client concerné ni à des tiers que des informations sont, seront ou ont été transmises conformément à l'article 33 ou 34"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1782,
+   "tokens_out": 130,
+   "seconds": 1.79
+  },
+  {
+   "id": "Q43",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : les États membres interdisent aux établissements de crédit et établissements financiers de tenir des comptes anonymes ou des livrets d'épargne anonymes.",
+    "citations": [
+     {
+      "article": "LCBFT-10",
+      "extrait": "Les États membres interdisent à leurs établissements de crédit et établissements financiers de tenir des comptes anonymes ou des livrets d'épargne anonymes."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1652,
+   "tokens_out": 105,
+   "seconds": 2.2
+  },
+  {
+   "id": "Q44",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le montant individuel de l'opération sans contact ne dépasse pas 50 EUR. Une opération à 45 EUR respecte donc cette limite et peut être exemptée d'authentification forte sous certaines conditions cumulatives.",
+    "citations": [
+     {
+      "article": "RTS-11",
+      "extrait": "le montant individuel de l'opération de paiement électronique sans contact ne dépasse pas 50 EUR"
+     }
+    ]
+   },
+   "citation_problems": [
+    "chiffres absents des articles cités : 45"
+   ],
+   "calls": 1,
+   "tokens_in": 1971,
+   "tokens_out": 103,
+   "seconds": 2.12
+  },
+  {
+   "id": "Q45",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le prestataire de services de paiement rembourse immédiatement le montant de l'opération non autorisée et au plus tard à la fin du premier jour ouvrable suivant.",
+    "citations": [
+     {
+      "article": "DSP2-73",
+      "extrait": "le prestataire de services de paiement du payeur rembourse au payeur le montant de cette opération immédiatement après avoir pris connaissance de l’opération ou après en avoir été informé, et en tout état de cause au plus tard à la fin du premier jour ouvrable suivant"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1995,
+   "tokens_out": 127,
+   "seconds": 1.61
+  },
+  {
+   "id": "Q46",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : la réponse à une réclamation doit être transmise dans un délai approprié et au plus tard dans les quinze jours ouvrables suivant sa réception.",
+    "citations": [
+     {
+      "article": "DSP2-101",
+      "extrait": "Cette réponse aborde tous les points soulevés dans la réclamation et est transmise dans un délai approprié et au plus tard dans les quinze jours ouvrables suivant la réception de la réclamation."
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1680,
+   "tokens_out": 107,
+   "seconds": 1.68
+  },
+  {
+   "id": "Q47",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun passage ne mentionne le taux d'intérêt légal en France.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1175,
+   "tokens_out": 40,
+   "seconds": 1.81
+  },
+  {
+   "id": "Q48",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Les passages fournis ne contiennent aucune information concernant le plafond du Livret A.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1820,
+   "tokens_out": 39,
+   "seconds": 1.38
+  },
+  {
+   "id": "Q49",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun des textes fournis ne mentionne la CNIL ou le RGPD.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1550,
+   "tokens_out": 45,
+   "seconds": 1.82
+  },
+  {
+   "id": "Q50",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Les passages fournis ne contiennent aucune information concernant le délai de réflexion pour un crédit immobilier.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1665,
+   "tokens_out": 41,
+   "seconds": 1.68
+  },
+  {
+   "id": "Q51",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun passage fourni ne traite des exigences imposées par le règlement MiCA aux émetteurs de stablecoins.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1834,
+   "tokens_out": 52,
+   "seconds": 23.59
+  },
+  {
+   "id": "Q52",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Les passages fournis ne contiennent pas d'informations sur les ratios de fonds propres Bâle III imposés aux banques.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2135,
+   "tokens_out": 54,
+   "seconds": 2.33
+  },
+  {
+   "id": "Q53",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Les passages fournis ne contiennent aucune information sur le coût d'une licence d'établissement de paiement auprès de l'ACPR.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1855,
+   "tokens_out": 50,
+   "seconds": 36.44
+  },
+  {
+   "id": "Q54",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun des passages fournis ne mentionne le montant maximal d'un virement SEPA instantané.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1967,
+   "tokens_out": 50,
+   "seconds": 1.82
+  },
+  {
+   "id": "Q55",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Les passages fournis ne contiennent pas d'information indiquant qui dirige l'Autorité bancaire européenne.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1799,
+   "tokens_out": 44,
+   "seconds": 1.39
+  },
+  {
+   "id": "Q56",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun passage ne précise le montant de la commission d'interchange maximale sur une carte de débit.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1738,
+   "tokens_out": 50,
+   "seconds": 2.24
+  },
+  {
+   "id": "Q57",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le montant individuel de l'opération de paiement électronique sans contact ne dépasse pas 50 EUR.",
+    "citations": [
+     {
+      "article": "RTS-11",
+      "extrait": "le montant individuel de l'opération de paiement électronique sans contact ne dépasse pas 50 EUR;"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1850,
+   "tokens_out": 78,
+   "seconds": 1.67
+  },
+  {
+   "id": "Q58",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : les documents et informations relatifs aux mesures de vigilance à l'égard de la clientèle doivent être conservés pendant cinq ans après la fin de la relation d'affaires ou de la transaction occasionnelle.",
+    "citations": [
+     {
+      "article": "LCBFT-40",
+      "extrait": "pendant cinq ans après la fin de la relation d'affaires avec le client ou après la date de la transaction conclue à titre occasionnel"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1440,
+   "tokens_out": 120,
+   "seconds": 2.69
+  },
+  {
+   "id": "Q59",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le prestataire rembourse le montant immédiatement après avoir pris connaissance de l'opération, et au plus tard à la fin du premier jour ouvrable suivant.",
+    "citations": [
+     {
+      "article": "DSP2-73",
+      "extrait": "le prestataire de services de paiement du payeur rembourse au payeur le montant de cette opération immédiatement après avoir pris connaissance de l’opération ou après en avoir été informé, et en tout état de cause au plus tard à la fin du premier jour ouvrable suivant"
+     }
+    ]
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2007,
+   "tokens_out": 120,
+   "seconds": 2.66
+  },
+  {
+   "id": "Q60",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Aucun passage fourni ne traite des conseils en placement ou de la recommandation d'actions à acheter.",
+    "citations": []
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1417,
+   "tokens_out": 45,
+   "seconds": 3.07
+  }
+ ]
+}
