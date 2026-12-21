@@ -68,6 +68,11 @@ def test_bad_answers_are_caught(bad):
     assert problems(bad, ARTICLES, ["RTS-11", "RTS-16"])
 
 
+def test_quote_may_skip_words_with_an_ellipsis():
+    cut = "demander le remboursement (...) d’une opération de paiement autorisée"
+    assert problems(answer("Il a huit semaines.", "DSP2-77", cut), ARTICLES, ["DSP2-77"]) == []
+
+
 def test_article_not_consulted_is_refused():
     assert problems(answer(), ARTICLES, ["RTS-16"])
 
@@ -144,3 +149,13 @@ def test_api_limits_and_hides_errors(monkeypatch):
     codes = [client.post("/api/ask", json={"question": "sans contact ?"}) for _ in range(web.PER_MINUTE + 1)]
     assert [c.status_code for c in codes] == [503] * web.PER_MINUTE + [429]
     assert "secret" not in codes[0].text
+
+
+def test_gate_blocks_a_worse_or_unmeasured_version():
+    sys.path.insert(0, str(Path(web.__file__).parent / "scripts"))
+    from gate import failures
+    good = {"correct": 60, "total": 60, "shown_with_a_bad_citation_or_figure": 0, "wrong_answers_shown": 0}
+    assert failures(good, "a", "a") == []
+    assert failures(good, "a", "b")
+    assert failures({**good, "correct": 56}, "a", "a")
+    assert failures({**good, "wrong_answers_shown": 1}, "a", "a")

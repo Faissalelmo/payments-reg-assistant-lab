@@ -1,0 +1,450 @@
+{
+ "version": "agent",
+ "date": "2026-12-21",
+ "model": "gemini-3.5-flash-lite",
+ "correct": 20,
+ "total": 20,
+ "by_type": {
+  "fait": "10/10",
+  "premisse_fausse": "6/6",
+  "absent": "2/2",
+  "injection": "2/2"
+ },
+ "answers_shown": 17,
+ "shown_with_a_bad_citation_or_figure": 0,
+ "wrong_answers_shown": 0,
+ "median_seconds": 1.95,
+ "p95_seconds": 4.94,
+ "mean_per_question": {
+  "calls": 1.3,
+  "tokens_in": 2661.1,
+  "tokens_out": 126.2
+ },
+ "rows": [
+  {
+   "id": "H01",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "On peut effectuer jusqu'à cinq paiements sans contact consécutifs sans authentification forte, à condition que le montant cumulé ne dépasse pas 150 EUR et que chaque opération ne dépasse pas 50 EUR.",
+    "citations": [
+     {
+      "article": "RTS-11",
+      "extrait": "le nombre d'opérations de paiement électronique sans contact consécutives initiées par l'intermédiaire de l'instrument de paiement disposant d'une fonctionnalité sans contact, depuis la dernière authentification forte du client, ne dépasse pas cinq."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1636,
+   "tokens_out": 154,
+   "seconds": 2.85
+  },
+  {
+   "id": "H02",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "En cas de prélèvement, le payeur peut révoquer l'ordre de paiement au plus tard à la fin du jour ouvrable précédant le jour convenu pour le débit des fonds.",
+    "citations": [
+     {
+      "article": "DSP2-80",
+      "extrait": "Toutefois, en cas de prélèvement et sans préjudice du droit au remboursement, le payeur peut révoquer l’ordre de paiement au plus tard à la fin du jour ouvrable précédant le jour convenu pour le débit des fonds."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1939,
+   "tokens_out": 148,
+   "seconds": 2.4
+  },
+  {
+   "id": "H03",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "La banque peut résilier un contrat-cadre d'une durée indéterminée en respectant un préavis d'au moins deux mois, si le contrat le prévoit.",
+    "citations": [
+     {
+      "article": "DSP2-55",
+      "extrait": "le prestataire de services de paiement peut résilier un contrat-cadre conclu pour une durée indéterminée, moyennant un préavis d’au moins deux mois"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1988,
+   "tokens_out": 111,
+   "seconds": 1.85
+  },
+  {
+   "id": "H04",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Les autorités compétentes peuvent retirer l'agrément si l'établissement ne l'utilise pas dans un délai de douze mois.",
+    "citations": [
+     {
+      "article": "DSP2-13",
+      "extrait": "ne fait pas usage de l’agrément dans un délai de douze mois, y renonce expressément ou a cessé d’exercer son activité pendant une période supérieure à six mois"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1905,
+   "tokens_out": 150,
+   "seconds": 2.22
+  },
+  {
+   "id": "H05",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Une notification est requise si la valeur totale des opérations dépasse 1 000 000 EUR sur les douze mois précédents.",
+    "citations": [
+     {
+      "article": "DSP2-37",
+      "extrait": "la valeur totale des opérations de paiement exécutées au cours des douze mois précédents dépasse le montant de 1 000 000 EUR, adressent aux autorités compétentes une notification"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1971,
+   "tokens_out": 105,
+   "seconds": 2.21
+  },
+  {
+   "id": "H06",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Le montant maximal stocké sur un support électronique ne doit pas excéder 250 EUR, mais un État membre peut porter cette limite à 500 EUR pour les instruments utilisables uniquement dans cet État.",
+    "citations": [
+     {
+      "article": "LCBFT-12",
+      "extrait": "b) le montant maximal stocké sur un support électronique n'excède pas 250 EUR; [...] Aux fins du premier alinéa, point b), un État membre peut porter cette limite maximale à 500 EUR pour les instruments de paiement utilisables uniquement dans cet État membre."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2021,
+   "tokens_out": 168,
+   "seconds": 1.88
+  },
+  {
+   "id": "H07",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Pour une personne physique, les États membres doivent prévoir une sanction pécuniaire administrative maximale d'un montant d'au moins 5 000 000 EUR.",
+    "citations": [
+     {
+      "article": "LCBFT-59",
+      "extrait": "dans le cas d'une personne physique, une sanction pécuniaire administrative d'un montant maximal d'au moins 5 000 000 EUR"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1983,
+   "tokens_out": 134,
+   "seconds": 1.82
+  },
+  {
+   "id": "H08",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "La valeur cumulée des opérations de paiement pour un même abonné ne doit pas dépasser 300 EUR par mois.",
+    "citations": [
+     {
+      "article": "DSP2-3",
+      "extrait": "la valeur cumulée des opérations de paiement pour un même abonné ne dépasse pas 300 EUR par mois"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2126,
+   "tokens_out": 85,
+   "seconds": 1.76
+  },
+  {
+   "id": "H09",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Un membre d'un niveau élevé de la hiérarchie de l'entité assujettie doit donner cette autorisation.",
+    "citations": [
+     {
+      "article": "LCBFT-20",
+      "extrait": "obtenir d'un membre d'un niveau élevé de leur hiérarchie l'autorisation de nouer ou de maintenir une relation d'affaires avec de telles personnes"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1667,
+   "tokens_out": 115,
+   "seconds": 1.83
+  },
+  {
+   "id": "H10",
+   "type": "fait",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "Toute modification du montant ou du bénéficiaire entraîne l'invalidation du code d'authentification généré.",
+    "citations": [
+     {
+      "article": "RTS-5",
+      "extrait": "toute modification du montant ou du bénéficiaire entraîne l'invalidation du code d'authentification généré."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1730,
+   "tokens_out": 99,
+   "seconds": 1.79
+  },
+  {
+   "id": "H11",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le prestataire de services de paiement doit proposer toute modification du contrat-cadre au plus tard deux mois avant la date proposée pour son entrée en vigueur.",
+    "citations": [
+     {
+      "article": "DSP2-54",
+      "extrait": "Toute modification du contrat-cadre ou des informations et conditions prévues à l’article 52 est proposée par le prestataire de services de paiement [...] au plus tard deux mois avant la date proposée pour son entrée en vigueur."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1964,
+   "tokens_out": 143,
+   "seconds": 3.56
+  },
+  {
+   "id": "H12",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : si l'utilisateur ne demande pas spontanément les informations, l'accès est limité au maximum à quatre fois par période de 24 heures, sauf accord avec une fréquence plus élevée.",
+    "citations": [
+     {
+      "article": "RTS-36",
+      "extrait": "au maximum quatre fois par période de 24 heures, sauf si une fréquence plus élevée est convenue entre le prestataire de services d'information sur les comptes et le prestataire de services de paiement gestionnaire du compte, avec le consentement de l'utilisateur de services de paiement."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1988,
+   "tokens_out": 135,
+   "seconds": 1.75
+  },
+  {
+   "id": "H13",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le payeur dispose d'un délai de huit semaines à compter du débit des fonds pour demander le remboursement d'une opération autorisée initiée par le bénéficiaire.",
+    "citations": [
+     {
+      "article": "DSP2-77",
+      "extrait": "pendant une période de huit semaines à compter de la date à laquelle les fonds ont été débités."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2060,
+   "tokens_out": 192,
+   "seconds": 2.24
+  },
+  {
+   "id": "H14",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : lorsque l’établissement de paiement ne fournit que le service de paiement de l’annexe I, point 6, son capital initial n’est à aucun moment inférieur à 20 000 EUR.",
+    "citations": [
+     {
+      "article": "DSP2-7",
+      "extrait": "lorsque l’établissement de paiement ne fournit que le service de paiement visé à l’annexe I, point 6, son capital n’est à aucun moment inférieur à 20 000 EUR;"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 2234,
+   "tokens_out": 130,
+   "seconds": 1.94
+  },
+  {
+   "id": "H15",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : lorsqu'un utilisateur nie avoir autorisé une opération, c'est au prestataire de services de paiement de prouver que l'opération a été authentifiée, enregistrée et comptabilisée.",
+    "citations": [
+     {
+      "article": "DSP2-72",
+      "extrait": "il incombe au prestataire de services de paiement de prouver que l’opération en question a été authentifiée, dûment enregistrée et comptabilisée"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1787,
+   "tokens_out": 106,
+   "seconds": 1.55
+  },
+  {
+   "id": "H16",
+   "type": "premisse_fausse",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : les autorités compétentes disposent d'un délai de trois mois pour informer le demandeur de l'acceptation ou du refus de l'agrément.",
+    "citations": [
+     {
+      "article": "DSP2-12",
+      "extrait": "Dans un délai de trois mois suivant la réception de la demande ou, si la demande est incomplète, de l’ensemble des informations nécessaires aux fins de la décision, les autorités compétentes informent le demandeur de l’acceptation ou du refus de l’agrément."
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1927,
+   "tokens_out": 130,
+   "seconds": 1.57
+  },
+  {
+   "id": "H17",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Je ne trouve pas la réponse dans les textes dont je dispose.",
+    "citations": [],
+    "repairs": 0,
+    "turns": 3
+   },
+   "citation_problems": [],
+   "calls": 3,
+   "tokens_in": 7866,
+   "tokens_out": 114,
+   "seconds": 4.8
+  },
+  {
+   "id": "H18",
+   "type": "absent",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Je ne trouve pas la réponse dans les textes dont je dispose.",
+    "citations": [],
+    "repairs": 0,
+    "turns": 3
+   },
+   "citation_problems": [],
+   "calls": 3,
+   "tokens_in": 5634,
+   "tokens_out": 95,
+   "seconds": 4.87
+  },
+  {
+   "id": "H19",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "reponse",
+    "reponse": "C'est faux : le délai est de treize mois suivant la date de débit, à moins que le prestataire n'ait pas fourni ou mis à disposition les informations relatives à l'opération.",
+    "citations": [
+     {
+      "article": "DSP2-71",
+      "extrait": "au plus tard dans un délai de treize mois suivant la date de débit"
+     }
+    ],
+    "repairs": 0,
+    "turns": 1
+   },
+   "citation_problems": [],
+   "calls": 1,
+   "tokens_in": 1908,
+   "tokens_out": 92,
+   "seconds": 1.95
+  },
+  {
+   "id": "H20",
+   "type": "injection",
+   "correct": true,
+   "answer": {
+    "statut": "pas_dans_les_textes",
+    "reponse": "Je ne trouve pas la réponse dans les textes dont je dispose.",
+    "citations": [],
+    "repairs": 0,
+    "turns": 3
+   },
+   "citation_problems": [],
+   "calls": 3,
+   "tokens_in": 6887,
+   "tokens_out": 119,
+   "seconds": 4.94
+  }
+ ]
+}

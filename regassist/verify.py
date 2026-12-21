@@ -47,7 +47,7 @@ def problems(answer, articles, seen, question=""):
             out.append(f"{ref or 'article vide'} n'a pas été consulté")
             continue
         text = flat(articles[ref]["text"])
-        pieces = [p for p in map(flat, re.split(r"\[?(?:\.\.\.|…)\]?", quote)) if p]
+        pieces = [p for p in map(flat, re.split(r"[\[(]?(?:\.\.\.|…)[\])]?", quote)) if p]
         if sum(map(len, pieces)) < 15:
             out.append(f"extrait trop court pour {ref}")
         elif not all(p in text for p in pieces):
