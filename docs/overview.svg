@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<defs><radialGradient id="bg" cx="22%" cy="18%" r="90%"><stop offset="0%" stop-color="#0f1830"/><stop offset="45%" stop-color="#0a0a0a"/><stop offset="100%" stop-color="#0a0a0a"/></radialGradient><marker id="ah" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#3b82f6"/></marker></defs>
+<rect width="1200" height="680" fill="url(#bg)"/>
+<rect x="40" y="36" width="1120" height="608" rx="18" fill="#111111" stroke="#262626" stroke-width="1.5"/>
+<circle cx="74" cy="65" r="6.5" fill="#ff5f57"/><circle cx="98" cy="65" r="6.5" fill="#febc2e"/><circle cx="122" cy="65" r="6.5" fill="#28c840"/>
+<text x="600" y="70" text-anchor="middle" fill="#8b8b8b" font-size="14">payments-reg-assistant.vercel.app</text>
+<line x1="40" y1="94" x2="1160" y2="94" stroke="#1e1e1e" stroke-width="1.5"/>
+<text x="76" y="140" fill="#fafafa" font-size="28" font-weight="700">EU Payments Regulation Assistant, Cited and Checked</text>
+<text x="76" y="168" fill="#a3a3a3" font-size="14">Answers in French from PSD2, the SCA rules and AMLD4 (224 articles), citing the exact article, or says it does not know.</text>
+<text x="76" y="196" fill="#6b7280" font-size="12" font-weight="600" letter-spacing="1.5">WORKFLOW</text>
+<rect x="76" y="212" width="190" height="74" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="171" y="244" text-anchor="middle" fill="#fafafa" font-size="15" font-weight="600">Question</text>
+<text x="171" y="266" text-anchor="middle" fill="#9ca3af" font-size="12">French, free text</text>
+<line x1="270" y1="249" x2="290" y2="249" stroke="#3b82f6" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="294" y="212" width="190" height="74" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="389" y="244" text-anchor="middle" fill="#fafafa" font-size="15" font-weight="600">Search</text>
+<text x="389" y="266" text-anchor="middle" fill="#9ca3af" font-size="12">meaning, top 6 of 411</text>
+<line x1="488" y1="249" x2="508" y2="249" stroke="#3b82f6" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="512" y="212" width="190" height="74" rx="12" fill="#0d0d0d" stroke="#3b82f6"/>
+<text x="607" y="244" text-anchor="middle" fill="#fafafa" font-size="15" font-weight="600">LangGraph agent</text>
+<text x="607" y="266" text-anchor="middle" fill="#9ca3af" font-size="12">search, read article</text>
+<line x1="706" y1="249" x2="726" y2="249" stroke="#3b82f6" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="730" y="212" width="190" height="74" rx="12" fill="#0d0d0d" stroke="#3b82f6"/>
+<text x="825" y="244" text-anchor="middle" fill="#fafafa" font-size="15" font-weight="600">Check in code</text>
+<text x="825" y="266" text-anchor="middle" fill="#9ca3af" font-size="12">quote + figures exist</text>
+<line x1="924" y1="249" x2="944" y2="249" stroke="#3b82f6" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="948" y="212" width="190" height="74" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="1043" y="244" text-anchor="middle" fill="#fafafa" font-size="15" font-weight="600">Answer</text>
+<text x="1043" y="266" text-anchor="middle" fill="#9ca3af" font-size="12">cited article, or refuse</text>
+<text x="76" y="352" fill="#6b7280" font-size="12" font-weight="600" letter-spacing="1.5">CORRECT ON 20 HELD-OUT QUESTIONS · gemini-3.5-flash-lite</text>
+<text x="76" y="391" fill="#d4d4d4" font-size="14">Model alone, no texts</text>
+<rect x="250" y="377" width="300" height="20" rx="5" fill="#1a1a1a"/>
+<rect x="250" y="377" width="180" height="20" rx="5" fill="#334155"/>
+<text x="562" y="392" fill="#fafafa" font-size="14" font-weight="600">12/20</text>
+<text x="76" y="425" fill="#d4d4d4" font-size="14">Simple RAG, one call</text>
+<rect x="250" y="411" width="300" height="20" rx="5" fill="#1a1a1a"/>
+<rect x="250" y="411" width="300" height="20" rx="5" fill="#334155"/>
+<text x="562" y="426" fill="#fafafa" font-size="14" font-weight="600">20/20</text>
+<text x="76" y="459" fill="#d4d4d4" font-size="14">Agent + check</text>
+<rect x="250" y="445" width="300" height="20" rx="5" fill="#1a1a1a"/>
+<rect x="250" y="445" width="300" height="20" rx="5" fill="#3b82f6"/>
+<text x="562" y="460" fill="#fafafa" font-size="14" font-weight="600">20/20</text>
+<text x="690" y="352" fill="#6b7280" font-size="12" font-weight="600" letter-spacing="1.5">ANSWERS SHOWN, HELD-OUT</text>
+<rect x="690" y="362" width="212" height="82" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="708" y="402" fill="#3b82f6" font-size="28" font-weight="700">8 → 0</text>
+<text x="708" y="426" fill="#a3a3a3" font-size="12.5">wrong answers, alone → agent</text>
+<rect x="918" y="362" width="212" height="82" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="936" y="402" fill="#3b82f6" font-size="28" font-weight="700">0/17</text>
+<text x="936" y="426" fill="#a3a3a3" font-size="12.5">unverifiable quotes (alone: 17/17)</text>
+<rect x="690" y="458" width="212" height="82" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="708" y="498" fill="#3b82f6" font-size="28" font-weight="700">6/6</text>
+<text x="708" y="522" fill="#a3a3a3" font-size="12.5">false premises corrected (alone: 2/6)</text>
+<rect x="918" y="458" width="212" height="82" rx="12" fill="#0d0d0d" stroke="#2a2a2a"/>
+<text x="936" y="498" fill="#3b82f6" font-size="28" font-weight="700">1.3 vs 1</text>
+<text x="936" y="522" fill="#a3a3a3" font-size="12.5">model calls, agent vs RAG</text>
+<text x="76" y="600" fill="#6b7280" font-size="12.5">The texts make the difference, not the agent: simple RAG scores the same. Questions and answer key by the same author. Not legal advice.</text>
+</svg>
